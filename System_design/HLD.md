@@ -2,6 +2,10 @@
 
 ## Architecture
 
+![HLD diagram](diagrams/hld.png)
+
+Mermaid source (renders on GitHub):
+
 ```mermaid
 flowchart LR
     U["Engineer, Architect,<br/>Change manager<br/>(Web UI, SSO)"] --> API["API service<br/>FastAPI"]

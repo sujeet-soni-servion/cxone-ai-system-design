@@ -18,6 +18,8 @@ This is a design only. Nothing has been built, and the numbers are estimates.
 7. Code orders the waves; a large model writes tests, rollback and risks.
 8. The change manager approves the plan.
 
+Diagrams: `diagrams/hld.png`, `diagrams/workflow.png`, `diagrams/sequence.png`.
+
 ## Key numbers
 | | |
 |---|---|

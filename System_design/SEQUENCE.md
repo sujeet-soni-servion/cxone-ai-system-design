@@ -2,6 +2,10 @@
 
 One migration from upload to an approved cutover plan.
 
+![Sequence diagram](diagrams/sequence.png)
+
+Mermaid source (renders on GitHub):
+
 ```mermaid
 sequenceDiagram
     autonumber

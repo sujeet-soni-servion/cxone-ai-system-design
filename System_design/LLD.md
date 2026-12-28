@@ -131,6 +131,10 @@ names; each must be matched to real CXone endpoints before building.
 
 ## 5. Workflow (LangGraph)
 
+![Workflow diagram](diagrams/workflow.png)
+
+Mermaid source (renders on GitHub):
+
 ```mermaid
 stateDiagram-v2
     [*] --> parse
