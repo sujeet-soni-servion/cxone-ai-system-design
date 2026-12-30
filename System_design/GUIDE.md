@@ -4,9 +4,6 @@ Goal: design (not build) an AI assistant that reads a legacy contact centre expo
 (skills, routing flows, IVR menus, integrations), maps every item to CXone, flags what
 does not carry over, and drafts a cutover plan that humans approve.
 
-It follows the structure of the [System_design reference](https://github.com/neeteshser/fde-first-repo/tree/main/System_design)
-with a different problem: migrating an existing contact centre instead of planning a
-new one from free text.
 
 ## What is different from the reference
 
